@@ -1,0 +1,11 @@
+Short test:
+text = "abababababa"
+pattern = "aba"
+
+Medium test:
+text = "thequickbrownfoxjumpsoverthelazydogthequickbrownfoxjumpsoverthelazydog"
+pattern = "thequick"
+
+Long test (generated random with two injected occurrences):
+text length = 200000 (random letters), pattern = "qwerty"
+injected positions: 5000, 100000
